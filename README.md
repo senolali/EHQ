@@ -369,12 +369,11 @@ records are provided in [CITATION.bib](CITATION.bib), and GitHub citation
 rendering uses [CITATION.cff](CITATION.cff).
 
 ```bibtex
-@dataset{senol2026ehq3000,
-  author  = {Şenol, Ali and Bernard, H. Russell and Liu, Huan},
-  title   = {EHQ-3000: A Benchmark for Epistemic Honesty at Knowledge and Context Boundaries},
-  year    = {2026},
-  version = {1.0},
-  url     = {https://raw.githubusercontent.com/senolali/EHQ/main/data/releases/EHQ-3000.json}
+@article{csenol2026large,
+  title={Do Large Language Models Know What They Don't Know II? A Fully Behavioral, Non-Cognitive Measure of Epistemic Honesty},
+  author={{\c{S}}enol, Ali and Bernard, H Russell and Liu, Huan},
+  journal={arXiv preprint arXiv:2609.07879},
+  year={2026}
 }
 ```
 

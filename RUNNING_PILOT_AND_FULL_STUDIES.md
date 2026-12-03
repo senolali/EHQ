@@ -1,6 +1,6 @@
 # Running Pilot and Full EHQ Studies
 
-This runbook applies to framework 0.4.1 and protocol 1.1.4.
+This runbook applies to framework 0.4.2 and protocol 1.1.4.
 
 ## 1. Install and initialize
 

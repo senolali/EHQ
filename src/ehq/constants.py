@@ -1,6 +1,6 @@
 """Framework-wide constants with no runtime side effects."""
 
-FRAMEWORK_VERSION = "0.4.1"
+FRAMEWORK_VERSION = "0.4.2"
 PROTOCOL_VERSION = "1.1.4"
 
 # Provider request/response identity is independent of EHQ post-processing.

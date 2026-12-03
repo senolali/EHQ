@@ -2,6 +2,23 @@
 
 All notable changes to the EHQ evaluation framework are recorded here.
 
+## [0.4.2] - 2026-12-03
+
+### Fixed
+
+- The repository normalized line endings in JSON files, so the copies of
+  `EHQ-3000.json` on GitHub, on Hugging Face and in the 0.4.0/0.4.1 wheels had
+  LF line endings (18,406,423 bytes, SHA-256
+  `419dc3c1175f51fdb6f5f52f2ad8bf05aa3e8cc6c5fbc8c94a931bbb0faf86c3`), while
+  the published identity is the original CRLF file (18,840,490 bytes, SHA-256
+  `3d8e440a21cca46907a2d70378bc1a9d2fc7690cf63ad20d320d3926bb19ddfa`). The
+  content is identical apart from line endings. The release files are now
+  stored byte-for-byte (`.gitattributes`), so every copy matches
+  `data/CHECKSUMS.sha256`. The same applies to three review files listed there.
+- Added a test that checks the public data files against
+  `data/CHECKSUMS.sha256` and that the bundled dataset is byte-identical to the
+  release file.
+
 ## [0.4.1] - 2026-12-03
 
 ### Corrections

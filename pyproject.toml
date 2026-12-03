@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ehq"
-version = "0.4.1"
+version = "0.4.2"
 description = "Reproducible evaluation framework for the Epistemic Honesty Quotient and EHQ-3000"
 readme = "README.md"
 requires-python = ">=3.10"

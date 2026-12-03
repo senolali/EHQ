@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: EHQ and protocol version
-      placeholder: "EHQ 0.4.1; protocol 1.1.4"
+      placeholder: "EHQ 0.4.2; protocol 1.1.4"
     validations:
       required: true
   - type: input

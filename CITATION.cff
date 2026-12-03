@@ -4,7 +4,7 @@ message: >-
   and this versioned software/data release.
 title: "EHQ: Epistemic Honesty Quotient Evaluation Framework and EHQ-3000"
 type: software
-version: 0.4.1
+version: 0.4.2
 date-released: 2026-12-03
 license: MIT
 authors:

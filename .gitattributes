@@ -8,3 +8,11 @@
 *.jsonl text eol=lf
 *.csv text eol=lf
 data/releases/EHQ-3000.json -diff
+
+# Published SHA-256 values are of the exact released bytes (CRLF line endings).
+# Store these files byte-for-byte so every copy matches data/CHECKSUMS.sha256.
+data/releases/EHQ-3000.json -text
+src/ehq/resources/project/data/releases/EHQ-3000.json -text
+data/review/model_cutoff_attestation.json -text
+data/review/release_gate_finalization_report.json -text
+data/review/secondary_human_review_300.jsonl -text

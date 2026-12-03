@@ -12,8 +12,12 @@ or generated results.
 - `review/model_cutoff_attestation.json`: frozen cutoff release attestation.
 - `review/release_gate_finalization_report.json`: metadata-only gate closure
   and scientific-content hash record.
-- `review/secondary_human_review_300.jsonl`: fixed independent secondary-review
-  sample and decisions.
+- `review/secondary_human_review_300.jsonl`: fixed 300-item secondary re-check
+  sample and decisions. The re-check was done by the same reviewer as the
+  primary review; its independence and blinding fields are superseded by
+  `review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md`.
+- `review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md`: correction record for the
+  secondary re-check.
 - `CHECKSUMS.sha256`: SHA-256 identities for public data/review files.
 
 See `docs/EHQ-3000_DATA_CARD.md` before reuse. The exact full dataset is

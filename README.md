@@ -67,7 +67,8 @@ service is required.
 Every subcategory contains 150 items. PCQ and HNQ include source evidence;
 PCQ additionally includes claim-level temporal-novelty records. All 1,500
 source-backed items received primary human review, and a fixed stratified
-20% sample received independent secondary human review. See the
+20% sample was re-checked in a second pass by the same reviewer (not
+independent; see the [correction note](data/review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md)). See the
 [data card](docs/EHQ-3000_DATA_CARD.md) for provenance, validation scope,
 limitations, and appropriate reuse.
 

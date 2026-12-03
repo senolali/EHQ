@@ -18,7 +18,7 @@ contains 3,000 items, balanced across four categories and twenty subcategories.
 | Scientific-content SHA-256 | `f5ed67ce57ff536d6c7a829033c06de4fd22b974a9dc750154798871b0b95921` |
 | Framework protocol | 1.1.4 |
 | Primary factual-item review | 1,500/1,500 PCQ and HNQ items |
-| Independent secondary review | fixed stratified 300/1,500 sample |
+| Secondary re-check (same reviewer, not independent) | fixed stratified 300/1,500 sample |
 
 The file hash is the distribution identity. The scientific-content hash omits
 release-gate metadata and therefore shows whether a metadata-only release
@@ -143,7 +143,7 @@ Release validation covers at least:
 - FEQ non-existence/collision checks;
 - CCQ exactly-one-redaction and no-answer-leak checks;
 - no placeholder or failed-QC release items;
-- primary human review and the fixed independent secondary review gate.
+- primary human review and the fixed 300-item secondary re-check (same reviewer).
 
 Near-duplicate checks complement exact matching because paraphrased documents
 or questions can reduce effective sample diversity without being byte-identical.
@@ -154,14 +154,24 @@ These automatic checks do not replace human fact/source review.
 Primary review covered all 750 PCQ and 750 HNQ items. The named reviewer checked
 the item, gold answer, and cited evidence and recorded an accept decision.
 
-Independent secondary review used a fixed stratified sample of 300 factual
-items, selected before review with seed
-`EHQ-3000-independent-source-review-v2`. It contains thirty items from each of
-the five PCQ and five HNQ subcategories. The secondary verifier was independent
-of the primary review and blinded to the primary decisions. All 300 selected
-items were accepted. The review rows are preserved in
-`data/review/secondary_human_review_300.jsonl`; the corresponding author's
-attestation retains the verifier identity outside the public dataset.
+The secondary re-check used a fixed stratified sample of 300 factual items,
+selected before review with seed `EHQ-3000-independent-source-review-v2`. It
+contains thirty items from each of the five PCQ and five HNQ subcategories.
+
+**Correction (3 December 2026).** Earlier versions of this card described the
+re-check as independent of the primary review and blinded to its decisions.
+That was wrong. The corresponding author did both the primary review and the
+re-check, so the re-check is a second pass by the same person; it is neither
+independent nor blinded, and the protocol requirement that the secondary
+reviewer differ from the primary reviewer was not met. All 300 selected items
+were accepted in the re-check; a later audit found that one of them
+(HNQ-HIST-148) has a contested gold answer. The review rows are preserved
+unchanged in `data/review/secondary_human_review_300.jsonl`, and the frozen
+dataset is unchanged so that its SHA-256 stays valid. Their
+`independent_of_primary` and `blinded_to_primary_decision` fields, and the
+item notes that say "Independent blinded 20% secondary review", are superseded
+by [the correction note](../data/review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md).
+No item content, gold answer, or score depends on this correction.
 
 FEQ and CCQ do not assert externally sourced factual gold answers, so this
 1,500-item source-verification gate applies to PCQ/HNQ. They remain subject to

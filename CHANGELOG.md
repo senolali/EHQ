@@ -2,6 +2,19 @@
 
 All notable changes to the EHQ evaluation framework are recorded here.
 
+## [Unreleased]
+
+### Corrections
+
+- The fixed 300-item PCQ/HNQ secondary review was described as independent of
+  the primary review and blinded to it. It was not: the corresponding author
+  did both passes. README, the data card, `data/README.md`, and the protocol
+  now say so, and `data/review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md`
+  records the correction. `EHQ-3000.json` and
+  `secondary_human_review_300.jsonl` are unchanged so their SHA-256 values stay
+  valid; the next dataset release will set `independent_of_primary` and
+  `blinded_to_primary_decision` to `false`.
+
 ## [0.4.0] - 2026-09-06
 
 ### Provider-neutral public release

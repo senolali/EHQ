@@ -291,6 +291,10 @@ named primary review, the fixed 20% independent secondary review, all weak-sourc
 replacements, all pilot adjudications, and all disagreements to be closed before
 the final dataset hash is frozen.
 
+Note (3 December 2026): for EHQ-3000 1.0 the independence requirement for the
+secondary review was not met; the same reviewer did both passes. See
+`data/review/SECONDARY_REVIEW_CORRECTION_2026-12-03.md`.
+
 Historical candidates are not part of this release. Only a file whose identity
 matches the documented release hash and which passes the current strict
 validator may be described as EHQ-3000.

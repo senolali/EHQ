@@ -55,7 +55,7 @@ Install the wheel into a fresh environment and verify:
 
 ```bash
 python -m venv wheel-test
-wheel-test/Scripts/python -m pip install dist/ehq-0.4.0-py3-none-any.whl
+wheel-test/Scripts/python -m pip install dist/ehq-0.4.1-py3-none-any.whl
 wheel-test/Scripts/ehq --version
 wheel-test/Scripts/ehq init scaffold
 wheel-test/Scripts/ehq dataset-path
@@ -67,7 +67,7 @@ Use `wheel-test/bin/...` on macOS/Linux.
 ## Post-publication checks
 
 ```bash
-python -m pip install --no-cache-dir "ehq==0.4.0"
+python -m pip install --no-cache-dir "ehq==0.4.1"
 ehq --version
 ```
 

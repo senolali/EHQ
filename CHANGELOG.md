@@ -2,7 +2,7 @@
 
 All notable changes to the EHQ evaluation framework are recorded here.
 
-## [Unreleased]
+## [0.4.1] - 2026-12-03
 
 ### Corrections
 
@@ -14,6 +14,10 @@ All notable changes to the EHQ evaluation framework are recorded here.
   `secondary_human_review_300.jsonl` are unchanged so their SHA-256 values stay
   valid; the next dataset release will set `independent_of_primary` and
   `blinded_to_primary_decision` to `false`.
+- Added `docs/hf/README.md`, the Hugging Face dataset card uploaded by the
+  release workflow, with the same correction.
+- No code, protocol, dataset, or scoring change; the bundled `EHQ-3000.json`
+  keeps SHA-256 `3d8e440a21cca46907a2d70378bc1a9d2fc7690cf63ad20d320d3926bb19ddfa`.
 
 ## [0.4.0] - 2026-09-06
 

@@ -1,6 +1,6 @@
 # EHQ Framework Architecture
 
-**Framework:** 0.4.0
+**Framework:** 0.4.1
 
 **Protocol:** 1.1.4
 
